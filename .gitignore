@@ -45,7 +45,7 @@ _site/
 *.jar
 *.war
 *.ear
-*.zip
+#*.zip
 *.tar.gz
 
 bin/
